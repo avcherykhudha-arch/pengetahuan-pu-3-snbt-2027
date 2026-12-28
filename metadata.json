@@ -1,0 +1,6 @@
+{
+  "name": "PENGETAHUAN DAN PEMAHAMAN UMUM GACOR MISTER JONAS 3",
+  "description": "Aplikasi latihan intensif, pembelajaran, dan simulasi Try Out SNBT 2027 Pengetahuan dan Pemahaman Umum berbasis HOTS dengan penilaian simulasi IRT 2PL, pembahasan ganda, dan narator otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
